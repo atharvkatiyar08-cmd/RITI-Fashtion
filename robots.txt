@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /RITI-Fashion/prototype-1-backup/
+Disallow: /RITI-Fashion/prototype-2-before-upgrade/
+Disallow: /RITI-Fashion/prototype-3-before-upgrade/
+
+# Replace the reserved .example hostname after the public domain is confirmed.
+Sitemap: https://atharvkatiyar08-cmd.github.io/RITI-Fashion/sitemap.xml
